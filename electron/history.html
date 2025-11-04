@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Search History</title>
+    <style>
+      body { font-family: Arial; background: #fafafa; padding: 20px; }
+      table { width: 100%; border-collapse: collapse; }
+      th, td { padding: 8px; border-bottom: 1px solid #ddd; }
+      th { background: #eee; }
+      .search { color: #007bff; }
+      .click { color: #28a745; }
+    </style>
+  </head>
+  <body>
+    <h2>Search & Click History</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Data</th>
+          <th>Timestamp</th>
+        </tr>
+      </thead>
+      <tbody id="history-body"></tbody>
+    </table>
+    <script src="historyRenderer.js"></script>
+  </body>
+</html>
